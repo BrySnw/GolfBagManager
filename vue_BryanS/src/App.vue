@@ -4,7 +4,8 @@ import { ref, onMounted } from 'vue';
 import ClubList from './components/clubList.vue';
 import ClubForm from './components/clubForm.vue';
 
-const API_URL = import.meta.env.VITE_API_URL;
+const API_URL = import.meta.env.VITE_API_URL ||
+    'https://golfbagmanager-api.onrender.com/api/clubs';
 
 const clubs = ref([]);
 const searchText = ref('');
